@@ -1,0 +1,12 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0f172a"/>
+  <rect x="80" y="90" width="1040" height="450" rx="32" fill="#111827" stroke="#38bdf8" stroke-width="4"/>
+  <text x="140" y="230" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="700">Budget Tracker</text>
+  <text x="140" y="300" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="28">Plan your month with clarity and confidence</text>
+  <rect x="140" y="340" width="220" height="110" rx="20" fill="#38bdf8"/>
+  <rect x="390" y="340" width="220" height="110" rx="20" fill="#f59e0b"/>
+  <rect x="640" y="340" width="220" height="110" rx="20" fill="#34d399"/>
+  <text x="180" y="395" fill="#0f172a" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">Income</text>
+  <text x="430" y="395" fill="#0f172a" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">Spend</text>
+  <text x="680" y="395" fill="#0f172a" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">Savings</text>
+</svg>

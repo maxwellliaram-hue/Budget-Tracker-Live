@@ -1,0 +1,14 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Open HPF ICT ACADEMY Elearning_platform.html",
+            "file": "c:\\Users\\MAXWELL HPF\\Documents\\elearning\\HPF ICT ACADEMY Elearning_platform.html"
+        }
+    ]
+}
